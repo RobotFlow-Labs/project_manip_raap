@@ -1,0 +1,59 @@
+{
+  "task_name": "pickup_the_banana",
+  "source_pkl": "pickup_the_banana_new.pkl",
+  "total_images": 8,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      233,
+      249,
+      3
+    ],
+    [
+      261,
+      257,
+      3
+    ],
+    [
+      249,
+      253,
+      3
+    ],
+    [
+      275,
+      337,
+      3
+    ],
+    [
+      291,
+      285,
+      3
+    ],
+    [
+      234,
+      295,
+      3
+    ],
+    [
+      259,
+      316,
+      3
+    ],
+    [
+      252,
+      391,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 8
+}

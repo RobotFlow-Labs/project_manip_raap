@@ -1,0 +1,69 @@
+{
+  "task_name": "close_the_microwave",
+  "source_pkl": "close_the_microwave_new.pkl",
+  "total_images": 10,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      597,
+      822,
+      3
+    ],
+    [
+      485,
+      904,
+      3
+    ],
+    [
+      549,
+      680,
+      3
+    ],
+    [
+      571,
+      505,
+      3
+    ],
+    [
+      484,
+      665,
+      3
+    ],
+    [
+      571,
+      501,
+      3
+    ],
+    [
+      575,
+      809,
+      3
+    ],
+    [
+      518,
+      517,
+      3
+    ],
+    [
+      529,
+      522,
+      3
+    ],
+    [
+      577,
+      830,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 10
+}

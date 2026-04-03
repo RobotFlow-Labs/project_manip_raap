@@ -1,0 +1,74 @@
+{
+  "task_name": "pickup_the_lid",
+  "source_pkl": "pickup_the_lid_new.pkl",
+  "total_images": 11,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      344,
+      350,
+      3
+    ],
+    [
+      332,
+      398,
+      3
+    ],
+    [
+      360,
+      385,
+      3
+    ],
+    [
+      352,
+      461,
+      3
+    ],
+    [
+      320,
+      337,
+      3
+    ],
+    [
+      354,
+      438,
+      3
+    ],
+    [
+      334,
+      356,
+      3
+    ],
+    [
+      372,
+      439,
+      3
+    ],
+    [
+      358,
+      393,
+      3
+    ],
+    [
+      385,
+      385,
+      3
+    ],
+    [
+      411,
+      568,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 11
+}

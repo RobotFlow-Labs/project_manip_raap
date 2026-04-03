@@ -1,0 +1,219 @@
+{
+  "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": {
+    "within_task": {
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.9572100043296814,
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.9453999996185303,
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.9238200187683105,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.8969100117683411,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.8742300271987915,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.7992200255393982
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8202400207519531,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.8105999827384949,
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.797510027885437,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.7848100066184998,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.7335299849510193,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.7130900025367737,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.6896399855613708
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8013799786567688,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.7906799912452698,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.7666500210762024,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.7509599924087524,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.7458199858665466,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.7382100224494934,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7156800031661987,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7145900130271912
+      }
+    }
+  },
+  "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": {
+    "within_task": {
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.9711800217628479,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.9572100043296814,
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.9442899823188782,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.9293299913406372,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.9203500151634216,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.8701000213623047
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8523499965667725,
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.8468400239944458,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8195400238037109,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.8092399835586548,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.7501999735832214,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.7275500297546387,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.6991299986839294
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.840969979763031,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8166499733924866,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.8083500266075134,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.798799991607666,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.7801899909973145,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.7661200165748596,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7402700185775757,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7392500042915344
+      }
+    }
+  },
+  "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": {
+    "within_task": {
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.9548599720001221,
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.9322599768638611,
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.9306600093841553,
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.9203500151634216,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.9082800149917603,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.8742300271987915
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.922249972820282,
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.9053300023078918,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8815000057220459,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.8378099799156189,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.8071100115776062,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.7898799777030945,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.7822700142860413
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8880699872970581,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.8642899990081787,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8628000020980835,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.861050009727478,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.8272299766540527,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.8231899738311768,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7968900203704834,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7925000190734863
+      }
+    }
+  },
+  "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": {
+    "within_task": {
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.9642400145530701,
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.9483000040054321,
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.9442899823188782,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.9306600093841553,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.9238200187683105,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.8452100157737732
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.8746100068092346,
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8618999719619751,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.825469970703125,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8144199848175049,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.72257000207901,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.7157700061798096,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.6777899861335754
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8392900228500366,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8237599730491638,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.8099600076675415,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.7971400022506714,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.7914800047874451,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.7901899814605713,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7623400092124939,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7373899817466736
+      }
+    }
+  },
+  "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": {
+    "within_task": {
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.9082800149917603,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.8753600120544434,
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.8701000213623047,
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.8623999953269958,
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.8452100157737732,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.7992200255393982
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.8985900282859802,
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8868799805641174,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8713899850845337,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.814050018787384,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.8112300038337708,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.7737200260162354,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.7600499987602234
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.8799200057983398,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8789499998092651,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.8725200295448303,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8480600118637085,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.823639988899231,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.8031899929046631,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7974799871444702,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7640100121498108
+      }
+    }
+  },
+  "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": {
+    "within_task": {
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.9711800217628479,
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.9483000040054321,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.9453999996185303,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": 0.9378100037574768,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.9322599768638611,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.8623999953269958
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8648499846458435,
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.8608700037002563,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8219000101089478,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.8099200129508972,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.741320013999939,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.7255200147628784,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.7045999765396118
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8632799983024597,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8233399987220764,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.820900022983551,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.8085700273513794,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.7951099872589111,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.7874299883842468,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7570199966430664,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.7432500123977661
+      }
+    }
+  },
+  "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_1.png": {
+    "within_task": {
+      "REAL_success_2023-07-20_Thu_Jul_20_14_39_51_2023_post_traj_1.png": 0.9642400145530701,
+      "REAL_success_2023-07-15_Sat_Jul_15_13_46_59_2023_post_traj_2.png": 0.9548599720001221,
+      "REAL_success_2023-06-23_Fri_Jun_23_16_25_28_2023_post_traj_1.png": 0.9378100037574768,
+      "REAL_success_2023-06-09_Fri_Jun__9_12_44_55_2023_post_traj_2.png": 0.9293299913406372,
+      "REAL_success_2023-06-23_Fri_Jun_23_17_06_25_2023_post_traj_1.png": 0.8969100117683411,
+      "RAIL_success_2023-07-21_Fri_Jul_21_20_08_03_2023_post_traj_2.png": 0.8753600120544434
+    },
+    "cross_task": {
+      "pickup_the_bowl": {
+        "RAIL_success_2023-08-28_Mon_Aug_28_12_39_15_2023_post_traj_2.png": 0.8997099995613098,
+        "REAL_success_2023-07-25_Tue_Jul_25_13_47_43_2023_post_traj_2.png": 0.8832100033760071,
+        "TRI_success_2023-11-02_Thu_Nov__2_16_49_52_2023_post_traj_1.png": 0.8672000169754028,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_2.png": 0.8598499894142151,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_00_09_2023_post_traj_1.png": 0.7841600179672241,
+        "TRI_success_2023-11-27_Mon_Nov_27_15_29_36_2023_post_traj_1.png": 0.7737799882888794,
+        "ILIAD_success_2023-07-20_Thu_Jul_20_12_50_09_2023_post_traj_1.png": 0.7574599981307983
+      },
+      "pickup_the_bottle": {
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_1.png": 0.8774399757385254,
+        "CLVR_success_2023-05-19_Fri_May_19_22_10_24_2023_post_traj_1.png": 0.8702899813652039,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_2.png": 0.8696600198745728,
+        "CLVR_success_2023-05-19_Fri_May_19_22_36_53_2023_post_traj_2.png": 0.8558099865913391,
+        "TRI_success_2023-10-23_Mon_Oct_23_15_40_38_2023_post_traj_2.png": 0.848110020160675,
+        "CLVR_success_2023-05-19_Fri_May_19_22_30_50_2023_post_traj_1.png": 0.8261399865150452,
+        "TRI_success_2023-11-09_Thu_Nov__9_15_38_01_2023_post_traj_1.png": 0.8031100034713745,
+        "TRI_success_2023-11-06_Mon_Nov__6_14_59_25_2023_post_traj_2.png": 0.7978100180625916
+      }
+    }
+  }
+}

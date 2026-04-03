@@ -1,0 +1,26 @@
+{
+  "dataset_name": "droid_masked_images",
+  "source_dataset": "droid",
+  "total_tasks": 12,
+  "total_images": 221,
+  "tasks": [
+    "open_the_microwave",
+    "pickup_the_lid",
+    "pickup_the_bowl",
+    "close_the_cabinet",
+    "close_the_microwave",
+    "pickup_the_bottle",
+    "pickup_the_banana",
+    "open_the_cabinet",
+    "open_the_drawer",
+    "close_the_drawer",
+    "pickup_the_cup",
+    "pickup_the_mug"
+  ],
+  "extraction_date": "2025-06-30T04:50:43",
+  "description": "masked_img images and traj trajectories extracted from the pkl file of the original droid dataset",
+  "data_types": [
+    "masked_img",
+    "traj"
+  ]
+}

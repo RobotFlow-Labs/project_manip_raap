@@ -1,0 +1,49 @@
+{
+  "task_name": "close_the_cabinet",
+  "source_pkl": "close_the_cabinet_new.pkl",
+  "total_images": 6,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      720,
+      1022,
+      3
+    ],
+    [
+      720,
+      564,
+      3
+    ],
+    [
+      720,
+      566,
+      3
+    ],
+    [
+      716,
+      1101,
+      3
+    ],
+    [
+      600,
+      884,
+      3
+    ],
+    [
+      677,
+      477,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 6
+}

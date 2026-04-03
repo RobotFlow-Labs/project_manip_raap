@@ -1,0 +1,366 @@
+{
+  "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": {
+    "within_task": {
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.9548599720001221,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.9505199790000916,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.8615999817848206,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.8480799794197083,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.819890022277832,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.6445099711418152
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.8992199897766113,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.8962799906730652,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.8522899746894836,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8118500113487244,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.801829993724823,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.800599992275238,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.7884699702262878,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.7836199998855591,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.7790799736976624,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.7785699963569641,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.7783799767494202,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.769320011138916,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.7681499719619751,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.7669500112533569,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.7447199821472168,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.738290011882782,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.6903300285339355
+      },
+      "open_the_microwave": {
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.8806599974632263,
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.8762000203132629,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8494799733161926,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.83992999792099,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8360900282859802,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.8349499702453613,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8284800052642822,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.8283200263977051,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8253800272941589,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.8184800148010254,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.808650016784668,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.799340009689331,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.7925400137901306,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.7891200184822083,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.7771900296211243,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.7748399972915649,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7678700089454651,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7431600093841553,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.7430700063705444
+      }
+    }
+  },
+  "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": {
+    "within_task": {
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.9548599720001221,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.9462500214576721,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.8691200017929077,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.8423299789428711,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.8361300230026245,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.681659996509552
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.8896300196647644,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.8852400183677673,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.883430004119873,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.8428199887275696,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8392400145530701,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.8313599824905396,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.8300700187683105,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.8032299876213074,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.7907099723815918,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.7889000177383423,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.7868099808692932,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.776390016078949,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.7763699889183044,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.7705600261688232,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.7694699764251709,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.7675300240516663,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.757099986076355
+      },
+      "open_the_microwave": {
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.9085699915885925,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.9035999774932861,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.8719599843025208,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8657799959182739,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8631500005722046,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8552600145339966,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.8486499786376953,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8426700234413147,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.8324800133705139,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.8290799856185913,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.824400007724762,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.8235200047492981,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.8143699765205383,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7940400242805481,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.7909299731254578,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.7909299731254578,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.7869899868965149,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.7805500030517578,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7779300212860107
+      }
+    }
+  },
+  "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": {
+    "within_task": {
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.9418100118637085,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.8575699925422668,
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.8480799794197083,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.8431900143623352,
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.8423299789428711,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.697130024433136
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.8868299722671509,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.882319986820221,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.8492900133132935,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.8492100238800049,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.8478999733924866,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.843970000743866,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.8379899859428406,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8360700011253357,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.8258500099182129,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.8118199706077576,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.7999699711799622,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.7935799956321716,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.7930399775505066,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.785830020904541,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.7777600288391113,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.7770000100135803,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.7197099924087524
+      },
+      "open_the_microwave": {
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.8757100105285645,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8733900189399719,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8704599738121033,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.8688899874687195,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.855650007724762,
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.8488199710845947,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.8424599766731262,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8322399854660034,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.8320500254631042,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8277000188827515,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.8259999752044678,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.8246700167655945,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.823360025882721,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.8192200064659119,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.7912399768829346,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.7903599739074707,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7828400135040283,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7788900136947632,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.7585999965667725
+      }
+    }
+  },
+  "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": {
+    "within_task": {
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.9505199790000916,
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.9462500214576721,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.8598399758338928,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.8575699925422668,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.8405900001525879,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.6745100021362305
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.896120011806488,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.895609974861145,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.8510800004005432,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.8259400129318237,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.8205599784851074,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8190600275993347,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.8167499899864197,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.8128299713134766,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.789330005645752,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.7836300134658813,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.7813599705696106,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.7720199823379517,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.7719299793243408,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.7673599720001221,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.7656099796295166,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.7572199702262878,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.7364500164985657
+      },
+      "open_the_microwave": {
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.8788999915122986,
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.8767799735069275,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8646600246429443,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.8540899753570557,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8516899943351746,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8440899848937988,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.8264600038528442,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8206200003623962,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.8201500177383423,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.8159199953079224,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.8085600137710571,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.807669997215271,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.796500027179718,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.7853900194168091,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.7773699760437012,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.7720900177955627,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7655400037765503,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.7638099789619446,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7478600144386292
+      }
+    }
+  },
+  "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": {
+    "within_task": {
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.8691200017929077,
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.8615999817848206,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.8598399758338928,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.8431900143623352,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.8265200257301331,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.6749500036239624
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.9232199788093567,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.9168099761009216,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.8863400220870972,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.8780199885368347,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.8772100210189819,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.8766300082206726,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.8714500069618225,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8677700161933899,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.8659200072288513,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.8571699857711792,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.8510800004005432,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.8439000248908997,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.8423100113868713,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.8158199787139893,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.8138399720191956,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.7742800116539001,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.7328900098800659
+      },
+      "open_the_microwave": {
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.8987299799919128,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8933600187301636,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8805099725723267,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.87322998046875,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.8709999918937683,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.8687899708747864,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8650500178337097,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.853380024433136,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8525800108909607,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.8433700203895569,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.8322399854660034,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.8319600224494934,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.8267999887466431,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.8255100250244141,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.8211600184440613,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.8137000203132629,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.8128399848937988,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7808200120925903,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7727100253105164
+      }
+    }
+  },
+  "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": {
+    "within_task": {
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.697130024433136,
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.681659996509552,
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": 0.6786999702453613,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.6749500036239624,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.6745100021362305,
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.6445099711418152
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.7643899917602539,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.758840024471283,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.7580699920654297,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.7193199992179871,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.6982200145721436,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.6974899768829346,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.690530002117157,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.681439995765686,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.6788300275802612,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.6734899878501892,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.6649399995803833,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.6635400056838989,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.6601899862289429,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.6589000225067139,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.64683997631073,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.6384099721908569,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.5776600241661072
+      },
+      "open_the_microwave": {
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.7716000080108643,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.7634299993515015,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.7612400054931641,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7610700130462646,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.7467300295829773,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.7323200106620789,
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.7307199835777283,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.7187600135803223,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.7145100235939026,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.7066100239753723,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.6963499784469604,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.6929399967193604,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.680840015411377,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.6805400252342224,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.6785299777984619,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.6695500016212463,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.6650599837303162,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.6616600155830383,
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.6604800224304199
+      }
+    }
+  },
+  "RAIL_success_2023-11-30_Thu_Nov_30_11_40_05_2023_post_traj_1.png": {
+    "within_task": {
+      "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png": 0.9418100118637085,
+      "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png": 0.8405900001525879,
+      "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png": 0.8361300230026245,
+      "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png": 0.8265200257301331,
+      "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png": 0.819890022277832,
+      "IPRL_success_2023-04-30_Sun_Apr_30_18_30_02_2023_post_traj_1.png": 0.6786999702453613
+    },
+    "cross_task": {
+      "open_the_drawer": {
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": 0.8486400246620178,
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": 0.8472599983215332,
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": 0.8461999893188477,
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": 0.8378900289535522,
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": 0.8289999961853027,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": 0.8272299766540527,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": 0.8198800086975098,
+        "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": 0.8174999952316284,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": 0.8157299757003784,
+        "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": 0.808459997177124,
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": 0.8046900033950806,
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": 0.8044499754905701,
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": 0.8035699725151062,
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": 0.79694002866745,
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": 0.7750599980354309,
+        "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": 0.7523900270462036,
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": 0.7438300251960754
+      },
+      "open_the_microwave": {
+        "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png": 0.8788999915122986,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png": 0.8715400099754333,
+        "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png": 0.8676699995994568,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png": 0.8636000156402588,
+        "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png": 0.8560199737548828,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png": 0.8557500243186951,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png": 0.8425700068473816,
+        "IPRL_success_2023-11-14_Tue_Nov_14_15_19_05_2023_post_traj_2.png": 0.829800009727478,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png": 0.8268700242042542,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png": 0.8263300061225891,
+        "IPRL_success_2023-06-30_Fri_Jun_30_18_54_02_2023_post_traj_2.png": 0.8227400183677673,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_2.png": 0.8207299709320068,
+        "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png": 0.8077999949455261,
+        "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_2.png": 0.7999600172042847,
+        "ILIAD_success_2023-05-31_Wed_May_31_18_14_33_2023_post_traj_2.png": 0.789680004119873,
+        "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_1.png": 0.7823100090026855,
+        "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png": 0.7771099805831909,
+        "IPRL_success_2023-08-24_Thu_Aug_24_12_43_10_2023_post_traj_2.png": 0.7753599882125854,
+        "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_2.png": 0.7688199877738953
+      }
+    }
+  }
+}

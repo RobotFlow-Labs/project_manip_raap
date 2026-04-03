@@ -1,0 +1,1275 @@
+{
+  "task_name": "open_the_drawer",
+  "similar_tasks": [
+    "open_the_cabinet",
+    "open_the_microwave"
+  ],
+  "image_similarities": {
+    "REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.879
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png",
+          "similarity_score": 0.867
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-02_Thu_Nov__2_17_05_53_2023_post_traj_1.png",
+          "similarity_score": 0.863
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.862
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.857
+        }
+      ],
+      "metadata": {
+        "image_path": "images/REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/REAL_success_2023-08-24_Thu_Aug_24_14_57_05_2023_post_traj_2.png",
+        "h5_index": 112,
+        "creation_date": "2023-08-24",
+        "trajectory_type": "traj",
+        "lab_or_source": "REAL"
+      }
+    },
+    "ILIAD_success_2023-05-19_Fri_May_19_12_53_10_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.878
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.878
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.869
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.849
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.847
+        }
+      ],
+      "metadata": {
+        "image_path": "images/ILIAD_success_2023-05-19_Fri_May_19_12_53_10_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/ILIAD_success_2023-05-19_Fri_May_19_12_53_10_2023_post_traj_1.png",
+        "h5_index": 113,
+        "creation_date": "2023-05-19",
+        "trajectory_type": "traj",
+        "lab_or_source": "ILIAD"
+      }
+    },
+    "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png",
+        "TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png",
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.857
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "TRI_success_2023-11-01_Wed_Nov__1_15_15_18_2023_post_traj_1.png",
+          "similarity_score": 0.847
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-29_Wed_Nov_29_16_40_47_2023_post_traj_2.png",
+          "similarity_score": 0.844
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_43_11_2023_post_traj_1.png",
+          "similarity_score": 0.843
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-10-26_Thu_Oct_26_21_37_09_2023_post_traj_1.png",
+          "similarity_score": 0.841
+        }
+      ],
+      "metadata": {
+        "image_path": "images/TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "h5_index": 114,
+        "creation_date": "2023-10-26",
+        "trajectory_type": "traj",
+        "lab_or_source": "TRI"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.861
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.855
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.845
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.838
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_1.png",
+          "similarity_score": 0.836
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_1.png",
+        "h5_index": 115,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.901
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.887
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.882
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.87
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png",
+          "similarity_score": 0.866
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png",
+        "h5_index": 116,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.899
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.886
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.877
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_1.png",
+          "similarity_score": 0.866
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.866
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "h5_index": 117,
+        "creation_date": "2023-07-14",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.883
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.877
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.867
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.856
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-06_Mon_Nov__6_17_34_50_2023_post_traj_2.png",
+          "similarity_score": 0.853
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png",
+        "h5_index": 118,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.924
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.904
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.904
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png",
+          "similarity_score": 0.9
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_54_46_2023_post_traj_2.png",
+          "similarity_score": 0.9
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "h5_index": 119,
+        "creation_date": "2023-07-05",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.886
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.879
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-06_Mon_Nov__6_17_34_50_2023_post_traj_2.png",
+          "similarity_score": 0.875
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.871
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-18_Thu_May_18_11_02_28_2023_post_traj_1.png",
+          "similarity_score": 0.854
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-15_Sat_Jul_15_19_09_48_2023_post_traj_2.png",
+        "h5_index": 120,
+        "creation_date": "2023-07-15",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.866
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "TRI_success_2023-11-01_Wed_Nov__1_15_15_18_2023_post_traj_1.png",
+          "similarity_score": 0.865
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.854
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-29_Wed_Nov_29_16_40_47_2023_post_traj_2.png",
+          "similarity_score": 0.838
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.837
+        }
+      ],
+      "metadata": {
+        "image_path": "images/PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/PennPAL_success_2023-07-07_Fri_Jul__7_20_45_41_2023_post_traj_2.png",
+        "h5_index": 121,
+        "creation_date": "2023-07-07",
+        "trajectory_type": "traj",
+        "lab_or_source": "PennPAL"
+      }
+    },
+    "TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_1.png",
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.844
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png",
+          "similarity_score": 0.83
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.829
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-29_Wed_Nov_29_16_40_47_2023_post_traj_2.png",
+          "similarity_score": 0.827
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.825
+        }
+      ],
+      "metadata": {
+        "image_path": "images/TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png",
+        "h5_index": 122,
+        "creation_date": "2023-10-19",
+        "trajectory_type": "traj",
+        "lab_or_source": "TRI"
+      }
+    },
+    "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.917
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png",
+          "similarity_score": 0.899
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.896
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.896
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.891
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png",
+        "h5_index": 123,
+        "creation_date": "2023-07-05",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.923
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.911
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png",
+          "similarity_score": 0.896
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.896
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.895
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png",
+        "h5_index": 124,
+        "creation_date": "2023-07-05",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png",
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "REAL_success_2023-05-20_Sat_May_20_16_02_52_2023_post_traj_2.png",
+          "similarity_score": 0.833
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "TRI_success_2023-11-01_Wed_Nov__1_15_15_18_2023_post_traj_1.png",
+          "similarity_score": 0.828
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.825
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-29_Wed_Nov_29_16_40_47_2023_post_traj_2.png",
+          "similarity_score": 0.821
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.812
+        }
+      ],
+      "metadata": {
+        "image_path": "images/TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png",
+        "h5_index": 125,
+        "creation_date": "2023-10-19",
+        "trajectory_type": "traj",
+        "lab_or_source": "TRI"
+      }
+    },
+    "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "TRI_success_2023-10-19_Thu_Oct_19_10_24_59_2023_post_traj_1.png",
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.845
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.845
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.837
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png",
+          "similarity_score": 0.835
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.834
+        }
+      ],
+      "metadata": {
+        "image_path": "images/TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_1.png",
+        "h5_index": 126,
+        "creation_date": "2023-10-26",
+        "trajectory_type": "traj",
+        "lab_or_source": "TRI"
+      }
+    },
+    "REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.901
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.886
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png",
+          "similarity_score": 0.883
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.883
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.881
+        }
+      ],
+      "metadata": {
+        "image_path": "images/REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/REAL_success_2023-05-20_Sat_May_20_15_16_11_2023_post_traj_2.png",
+        "h5_index": 127,
+        "creation_date": "2023-05-20",
+        "trajectory_type": "traj",
+        "lab_or_source": "REAL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.866
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.864
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.858
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.858
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.853
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_2.png",
+        "h5_index": 128,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.907
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.896
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_1.png",
+          "similarity_score": 0.877
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_2.png",
+          "similarity_score": 0.871
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_13_26_51_2023_post_traj_1.png",
+          "similarity_score": 0.87
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png",
+        "h5_index": 129,
+        "creation_date": "2023-06-01",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.879
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.868
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.864
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.86
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.855
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png",
+        "h5_index": 130,
+        "creation_date": "2023-07-14",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "IRIS_success_2023-07-05_Wed_Jul__5_15_44_47_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.907
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.894
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_1.png",
+          "similarity_score": 0.891
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-30_Thu_Nov_30_11_39_35_2023_post_traj_1.png",
+          "similarity_score": 0.886
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.875
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-07-05_Wed_Jul__5_15_44_47_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-07-05_Wed_Jul__5_15_44_47_2023_post_traj_1.png",
+        "h5_index": 131,
+        "creation_date": "2023-07-05",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.892
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-06_Mon_Nov__6_17_34_50_2023_post_traj_2.png",
+          "similarity_score": 0.887
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.88
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.878
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.864
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png",
+        "h5_index": 132,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png",
+        "IRIS_success_2023-06-01_Thu_Jun__1_13_31_24_2023_post_traj_2.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.871
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.865
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-29_Wed_Nov_29_16_40_47_2023_post_traj_2.png",
+          "similarity_score": 0.864
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png",
+          "similarity_score": 0.864
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "TRI_success_2023-11-01_Wed_Nov__1_15_15_18_2023_post_traj_1.png",
+          "similarity_score": 0.862
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png",
+        "h5_index": 133,
+        "creation_date": "2023-05-13",
+        "trajectory_type": "traj",
+        "lab_or_source": "IPRL"
+      }
+    },
+    "IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "IPRL_success_2023-05-13_Sat_May_13_09_41_44_2023_post_traj_1.png",
+        "TRI_success_2023-10-26_Thu_Oct_26_11_14_34_2023_post_traj_2.png",
+        "TRI_success_2023-10-19_Thu_Oct_19_12_06_40_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.875
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-10-26_Thu_Oct_26_21_27_48_2023_post_traj_2.png",
+          "similarity_score": 0.858
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png",
+          "similarity_score": 0.852
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-14_Tue_Nov_14_18_54_27_2023_post_traj_2.png",
+          "similarity_score": 0.851
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.846
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-05-25_Thu_May_25_13_48_15_2023_post_traj_2.png",
+        "h5_index": 134,
+        "creation_date": "2023-05-25",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.868
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.854
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.854
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.852
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_13_11_52_2023_post_traj_1.png",
+          "similarity_score": 0.842
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png",
+        "h5_index": 135,
+        "creation_date": "2023-07-14",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_51_33_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_52_26_2023_post_traj_1.png",
+        "IRIS_success_2023-07-05_Wed_Jul__5_15_50_42_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.929
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-09_Thu_Nov__9_10_21_39_2023_post_traj_1.png",
+          "similarity_score": 0.91
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-20_Mon_Nov_20_11_12_47_2023_post_traj_2.png",
+          "similarity_score": 0.897
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_1.png",
+          "similarity_score": 0.897
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "RAIL_success_2023-11-16_Thu_Nov_16_11_07_14_2023_post_traj_2.png",
+          "similarity_score": 0.895
+        }
+      ],
+      "metadata": {
+        "image_path": "images/IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/IRIS_success_2023-07-05_Wed_Jul__5_15_49_25_2023_post_traj_1.png",
+        "h5_index": 136,
+        "creation_date": "2023-07-05",
+        "trajectory_type": "traj",
+        "lab_or_source": "IRIS"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.871
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.859
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.856
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.852
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_58_20_2023_post_traj_2.png",
+          "similarity_score": 0.852
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_18_35_50_2023_post_traj_2.png",
+        "h5_index": 137,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.891
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.879
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.865
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-08-24_Thu_Aug_24_12_45_57_2023_post_traj_1.png",
+          "similarity_score": 0.858
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.857
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png",
+        "h5_index": 138,
+        "creation_date": "2023-07-14",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_17_24_54_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.884
+        },
+        {
+          "task": "open_the_cabinet",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_19_17_52_2023_post_traj_2.png",
+          "similarity_score": 0.881
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.872
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.859
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-06_Mon_Nov__6_17_34_50_2023_post_traj_2.png",
+          "similarity_score": 0.857
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_1.png",
+        "h5_index": 139,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_52_23_2023_post_traj_2.png",
+        "RAIL_success_2023-07-21_Fri_Jul_21_18_24_16_2023_post_traj_2.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-11-24_Fri_Nov_24_19_46_06_2023_post_traj_1.png",
+          "similarity_score": 0.879
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.871
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.859
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.858
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "IPRL_success_2023-06-30_Fri_Jun_30_18_57_47_2023_post_traj_2.png",
+          "similarity_score": 0.857
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_18_45_10_2023_post_traj_1.png",
+        "h5_index": 140,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    },
+    "RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png": {
+      "similar_images_within_task": [
+        "RAIL_success_2023-07-21_Fri_Jul_21_16_39_33_2023_post_traj_2.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_15_52_29_2023_post_traj_1.png",
+        "RAIL_success_2023-07-14_Fri_Jul_14_14_27_58_2023_post_traj_1.png"
+      ],
+      "similar_images_cross_task": [
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_47_34_2023_post_traj_2.png",
+          "similarity_score": 0.882
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_49_52_2023_post_traj_2.png",
+          "similarity_score": 0.866
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_16_03_55_2023_post_traj_2.png",
+          "similarity_score": 0.851
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "TRI_success_2023-11-08_Wed_Nov__8_15_31_03_2023_post_traj_2.png",
+          "similarity_score": 0.851
+        },
+        {
+          "task": "open_the_microwave",
+          "image": "ILIAD_success_2023-05-07_Sun_May__7_16_43_11_2023_post_traj_1.png",
+          "similarity_score": 0.847
+        }
+      ],
+      "metadata": {
+        "image_path": "images/RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png",
+        "full_path": "/home/zqy/projects/datasets/droid_masked_images/open_the_drawer/images/RAIL_success_2023-07-21_Fri_Jul_21_16_34_50_2023_post_traj_2.png",
+        "h5_index": 141,
+        "creation_date": "2023-07-21",
+        "trajectory_type": "traj",
+        "lab_or_source": "RAIL"
+      }
+    }
+  },
+  "generation_info": {
+    "created_at": "2025-08-11 17:05:42",
+    "method": "faiss_clip_features_similarity_search",
+    "total_images_in_task": 30,
+    "h5_file_used": "droid_masked_images_features.h5"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "task_name": "pickup_the_bottle",
+  "source_pkl": "pickup_the_bottle_new.pkl",
+  "total_images": 12,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      272,
+      240,
+      3
+    ],
+    [
+      308,
+      293,
+      3
+    ],
+    [
+      338,
+      305,
+      3
+    ],
+    [
+      384,
+      272,
+      3
+    ],
+    [
+      354,
+      316,
+      3
+    ],
+    [
+      298,
+      272,
+      3
+    ],
+    [
+      263,
+      224,
+      3
+    ],
+    [
+      286,
+      278,
+      3
+    ],
+    [
+      342,
+      250,
+      3
+    ],
+    [
+      275,
+      242,
+      3
+    ],
+    [
+      325,
+      251,
+      3
+    ],
+    [
+      289,
+      255,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 12
+}

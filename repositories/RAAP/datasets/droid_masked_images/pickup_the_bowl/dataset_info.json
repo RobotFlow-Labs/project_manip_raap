@@ -1,0 +1,74 @@
+{
+  "task_name": "pickup_the_bowl",
+  "source_pkl": "pickup_the_bowl_new.pkl",
+  "total_images": 11,
+  "image_format": "PNG",
+  "image_directory": "images",
+  "extraction_date": "2025-06-30T04:50:42",
+  "original_keys": [
+    "img",
+    "masked_img",
+    "mask",
+    "traj",
+    "name"
+  ],
+  "image_shapes": [
+    [
+      179,
+      374,
+      3
+    ],
+    [
+      245,
+      265,
+      3
+    ],
+    [
+      316,
+      349,
+      3
+    ],
+    [
+      225,
+      339,
+      3
+    ],
+    [
+      277,
+      328,
+      3
+    ],
+    [
+      295,
+      304,
+      3
+    ],
+    [
+      255,
+      310,
+      3
+    ],
+    [
+      219,
+      281,
+      3
+    ],
+    [
+      271,
+      311,
+      3
+    ],
+    [
+      267,
+      320,
+      3
+    ],
+    [
+      345,
+      462,
+      3
+    ]
+  ],
+  "has_traj_data": true,
+  "traj_count": 11
+}

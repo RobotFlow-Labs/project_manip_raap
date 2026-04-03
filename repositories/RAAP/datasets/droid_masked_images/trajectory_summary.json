@@ -1,0 +1,1235 @@
+{
+  "dataset_info": {
+    "name": "droid_masked_images_trajectories",
+    "description": "merged DROID dataset trajectories",
+    "total_tasks": 12,
+    "total_trajectories": 221
+  },
+  "tasks": {
+    "open_the_microwave": {
+      "trajectory_count": 42,
+      "trajectories": [
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:26:51_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:26:51_2023_post_traj_1",
+          "point_count": 40
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:26:51_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:26:51_2023_post_traj_2",
+          "point_count": 40
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:56:43_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:56:43_2023_post_traj_1",
+          "point_count": 42
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-08_Wed_Nov__8_16:03:55_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-08_Wed_Nov__8_16:03:55_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-08_Wed_Nov__8_16:03:55_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-08_Wed_Nov__8_16:03:55_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-10-26_Thu_Oct_26_21:37:09_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-10-26_Thu_Oct_26_21:37:09_2023_post_traj_1",
+          "point_count": 27
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-10-26_Thu_Oct_26_21:37:09_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-10-26_Thu_Oct_26_21:37:09_2023_post_traj_2",
+          "point_count": 27
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:11:52_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:11:52_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:11:52_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:11:52_2023_post_traj_2",
+          "point_count": 21
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-08_Wed_Nov__8_15:31:03_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-08_Wed_Nov__8_15:31:03_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-08_Wed_Nov__8_15:31:03_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-08_Wed_Nov__8_15:31:03_2023_post_traj_2",
+          "point_count": 13
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-24_Fri_Nov_24_19:46:06_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-11-24_Fri_Nov_24_19:46:06_2023_post_traj_1",
+          "point_count": 165
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-24_Fri_Nov_24_19:46:06_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-11-24_Fri_Nov_24_19:46:06_2023_post_traj_2",
+          "point_count": 165
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:54:46_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:54:46_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:43:11_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:43:11_2023_post_traj_1",
+          "point_count": 23
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:49:52_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:49:52_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:49:52_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:49:52_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:57:47_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:57:47_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-18_Thu_May_18_11:02:28_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-18_Thu_May_18_11:02:28_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:58:20_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:58:20_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:58:20_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:58:20_2023_post_traj_2",
+          "point_count": 21
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:47:34_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:47:34_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:47:34_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:47:34_2023_post_traj_2",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:57:16_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:57:16_2023_post_traj_1",
+          "point_count": 18
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:57:16_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:57:16_2023_post_traj_2",
+          "point_count": 18
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:53:25_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:53:25_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-02_Thu_Nov__2_17:05:53_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-11-02_Thu_Nov__2_17:05:53_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-02_Thu_Nov__2_17:05:53_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-11-02_Thu_Nov__2_17:05:53_2023_post_traj_2",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_12:43:10_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_12:43:10_2023_post_traj_2",
+          "point_count": 16
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:20:31_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:20:31_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-10-26_Thu_Oct_26_21:27:48_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-10-26_Thu_Oct_26_21:27:48_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-06_Mon_Nov__6_17:34:50_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-06_Mon_Nov__6_17:34:50_2023_post_traj_2",
+          "point_count": 11
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:40:46_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:40:46_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_13:40:46_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_13:40:46_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:54:02_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:54:02_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "open_the_microwave_TRI_success_2023-11-09_Thu_Nov__9_10:21:39_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-09_Thu_Nov__9_10:21:39_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_12:45:57_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_12:45:57_2023_post_traj_1",
+          "point_count": 26
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-08-24_Thu_Aug_24_12:45:57_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-08-24_Thu_Aug_24_12:45:57_2023_post_traj_2",
+          "point_count": 16
+        },
+        {
+          "id": "open_the_microwave_ILIAD_success_2023-05-31_Wed_May_31_18:14:33_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-31_Wed_May_31_18:14:33_2023_post_traj_2",
+          "point_count": 18
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-14_Tue_Nov_14_15:19:05_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-11-14_Tue_Nov_14_15:19:05_2023_post_traj_1",
+          "point_count": 19
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-11-14_Tue_Nov_14_15:19:05_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-11-14_Tue_Nov_14_15:19:05_2023_post_traj_2",
+          "point_count": 19
+        },
+        {
+          "id": "open_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:55:22_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:55:22_2023_post_traj_2",
+          "point_count": 15
+        }
+      ],
+      "point_count_stats": {
+        "min": 11,
+        "max": 165,
+        "avg": 26.476190476190474
+      }
+    },
+    "pickup_the_lid": {
+      "trajectory_count": 11,
+      "trajectories": [
+        {
+          "id": "pickup_the_lid_REAL_success_2023-06-09_Fri_Jun__9_12:22:35_2023_post_traj_1",
+          "original_id": "REAL_success_2023-06-09_Fri_Jun__9_12:22:35_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-06-09_Fri_Jun__9_12:22:35_2023_post_traj_2",
+          "original_id": "REAL_success_2023-06-09_Fri_Jun__9_12:22:35_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-06-09_Fri_Jun__9_12:44:55_2023_post_traj_2",
+          "original_id": "REAL_success_2023-06-09_Fri_Jun__9_12:44:55_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-06-23_Fri_Jun_23_17:06:25_2023_post_traj_1",
+          "original_id": "REAL_success_2023-06-23_Fri_Jun_23_17:06:25_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_RAIL_success_2023-07-21_Fri_Jul_21_20:08:03_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_20:08:03_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-07-15_Sat_Jul_15_14:13:12_2023_post_traj_1",
+          "original_id": "REAL_success_2023-07-15_Sat_Jul_15_14:13:12_2023_post_traj_1",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_lid_TRI_success_2023-10-16_Mon_Oct_16_16:58:50_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-16_Mon_Oct_16_16:58:50_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-07-20_Thu_Jul_20_14:39:51_2023_post_traj_1",
+          "original_id": "REAL_success_2023-07-20_Thu_Jul_20_14:39:51_2023_post_traj_1",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-07-15_Sat_Jul_15_13:46:59_2023_post_traj_1",
+          "original_id": "REAL_success_2023-07-15_Sat_Jul_15_13:46:59_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-07-15_Sat_Jul_15_13:46:59_2023_post_traj_2",
+          "original_id": "REAL_success_2023-07-15_Sat_Jul_15_13:46:59_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_lid_REAL_success_2023-06-23_Fri_Jun_23_16:25:28_2023_post_traj_1",
+          "original_id": "REAL_success_2023-06-23_Fri_Jun_23_16:25:28_2023_post_traj_1",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 9,
+        "max": 10,
+        "avg": 9.818181818181818
+      }
+    },
+    "pickup_the_bowl": {
+      "trajectory_count": 11,
+      "trajectories": [
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-11-09_Thu_Nov__9_15:00:09_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-09_Thu_Nov__9_15:00:09_2023_post_traj_1",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-11-09_Thu_Nov__9_15:00:09_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-09_Thu_Nov__9_15:00:09_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_REAL_success_2023-07-25_Tue_Jul_25_13:47:43_2023_post_traj_2",
+          "original_id": "REAL_success_2023-07-25_Tue_Jul_25_13:47:43_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-10-23_Mon_Oct_23_16:21:24_2023_post_traj_2",
+          "original_id": "TRI_success_2023-10-23_Mon_Oct_23_16:21:24_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_IRIS_success_2023-03-02_Thu_Mar__2_14_59_23_2023_post_traj_2",
+          "original_id": "IRIS_success_2023-03-02_Thu_Mar__2_14_59_23_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_RAIL_success_2023-08-28_Mon_Aug_28_12:39:15_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-08-28_Mon_Aug_28_12:39:15_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-11-27_Mon_Nov_27_15:29:36_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-27_Mon_Nov_27_15:29:36_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_ILIAD_success_2023-07-20_Thu_Jul_20_12:50:09_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_12:50:09_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_ILIAD_success_2023-07-20_Thu_Jul_20_12:50:09_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_12:50:09_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-11-02_Thu_Nov__2_16:49:52_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-02_Thu_Nov__2_16:49:52_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bowl_TRI_success_2023-11-02_Thu_Nov__2_16:52:30_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-02_Thu_Nov__2_16:52:30_2023_post_traj_1",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 9,
+        "max": 25,
+        "avg": 11.272727272727273
+      }
+    },
+    "close_the_cabinet": {
+      "trajectory_count": 6,
+      "trajectories": [
+        {
+          "id": "close_the_cabinet_RAIL_success_2023-11-14_Tue_Nov_14_19:15:39_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-14_Tue_Nov_14_19:15:39_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "close_the_cabinet_IPRL_success_2023-04-30_Sun_Apr_30_18:25:04_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-04-30_Sun_Apr_30_18:25:04_2023_post_traj_1",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_cabinet_IPRL_success_2023-04-30_Sun_Apr_30_18:25:04_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-04-30_Sun_Apr_30_18:25:04_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_cabinet_RAIL_success_2023-11-14_Tue_Nov_14_18:55:12_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-14_Tue_Nov_14_18:55:12_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "close_the_cabinet_RAIL_success_2023-11-14_Tue_Nov_14_18:55:12_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-11-14_Tue_Nov_14_18:55:12_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "close_the_cabinet_REAL_success_2023-08-24_Thu_Aug_24_16:12:09_2023_post_traj_2",
+          "original_id": "REAL_success_2023-08-24_Thu_Aug_24_16:12:09_2023_post_traj_2",
+          "point_count": 12
+        }
+      ],
+      "point_count_stats": {
+        "min": 12,
+        "max": 25,
+        "avg": 17.833333333333332
+      }
+    },
+    "close_the_microwave": {
+      "trajectory_count": 10,
+      "trajectories": [
+        {
+          "id": "close_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:57:31_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:57:31_2023_post_traj_1",
+          "point_count": 11
+        },
+        {
+          "id": "close_the_microwave_ILIAD_success_2023-05-07_Sun_May__7_16:49:18_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-07_Sun_May__7_16:49:18_2023_post_traj_1",
+          "point_count": 11
+        },
+        {
+          "id": "close_the_microwave_ILIAD_success_2023-05-31_Wed_May_31_17:45:45_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-31_Wed_May_31_17:45:45_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "close_the_microwave_TRI_success_2023-11-14_Tue_Nov_14_11:31:01_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-14_Tue_Nov_14_11:31:01_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_microwave_TRI_success_2023-12-05_Tue_Dec__5_17:06:35_2023_post_traj_2",
+          "original_id": "TRI_success_2023-12-05_Tue_Dec__5_17:06:35_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "close_the_microwave_TRI_success_2023-11-14_Tue_Nov_14_11:29:42_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-14_Tue_Nov_14_11:29:42_2023_post_traj_1",
+          "point_count": 11
+        },
+        {
+          "id": "close_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_19:00:41_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_19:00:41_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "close_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_19:00:41_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_19:00:41_2023_post_traj_2",
+          "point_count": 13
+        },
+        {
+          "id": "close_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_19:00:16_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_19:00:16_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_microwave_IPRL_success_2023-06-30_Fri_Jun_30_18:55:47_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_18:55:47_2023_post_traj_1",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 10,
+        "max": 13,
+        "avg": 11.0
+      }
+    },
+    "pickup_the_bottle": {
+      "trajectory_count": 12,
+      "trajectories": [
+        {
+          "id": "pickup_the_bottle_RAIL_success_2023-10-09_Mon_Oct__9_10:47:59_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-10-09_Mon_Oct__9_10:47:59_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-05-19_Fri_May_19_22:30:50_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-19_Fri_May_19_22:30:50_2023_post_traj_1",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-05-19_Fri_May_19_22:30:50_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-19_Fri_May_19_22:30:50_2023_post_traj_2",
+          "point_count": 8
+        },
+        {
+          "id": "pickup_the_bottle_TRI_success_2023-12-06_Wed_Dec__6_15:25:39_2023_post_traj_1",
+          "original_id": "TRI_success_2023-12-06_Wed_Dec__6_15:25:39_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-05-19_Fri_May_19_22:36:53_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-19_Fri_May_19_22:36:53_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-05-19_Fri_May_19_22:36:53_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-19_Fri_May_19_22:36:53_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-06-06_Tue_Jun__6_02:03:01_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-06-06_Tue_Jun__6_02:03:01_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_CLVR_success_2023-05-19_Fri_May_19_22:10:24_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-19_Fri_May_19_22:10:24_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_TRI_success_2023-11-09_Thu_Nov__9_15:38:01_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-09_Thu_Nov__9_15:38:01_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_RAIL_success_2023-10-05_Thu_Oct__5_09:47:28_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-10-05_Thu_Oct__5_09:47:28_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_TRI_success_2023-11-06_Mon_Nov__6_14:59:25_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-06_Mon_Nov__6_14:59:25_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_bottle_TRI_success_2023-10-23_Mon_Oct_23_15:40:38_2023_post_traj_2",
+          "original_id": "TRI_success_2023-10-23_Mon_Oct_23_15:40:38_2023_post_traj_2",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 8,
+        "max": 10,
+        "avg": 9.75
+      }
+    },
+    "pickup_the_banana": {
+      "trajectory_count": 8,
+      "trajectories": [
+        {
+          "id": "pickup_the_banana_PennPAL_success_2023-10-01_Sun_Oct__1_17:11:49_2023_post_traj_1",
+          "original_id": "PennPAL_success_2023-10-01_Sun_Oct__1_17:11:49_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_banana_RAIL_success_2023-06-26_Mon_Jun_26_15:24:15_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-06-26_Mon_Jun_26_15:24:15_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_banana_RAIL_success_2023-06-26_Mon_Jun_26_15:24:15_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-06-26_Mon_Jun_26_15:24:15_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_banana_PennPAL_success_2023-10-01_Sun_Oct__1_17:18:24_2023_post_traj_1",
+          "original_id": "PennPAL_success_2023-10-01_Sun_Oct__1_17:18:24_2023_post_traj_1",
+          "point_count": 7
+        },
+        {
+          "id": "pickup_the_banana_PennPAL_success_2023-10-01_Sun_Oct__1_17:18:24_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-10-01_Sun_Oct__1_17:18:24_2023_post_traj_2",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_banana_RAIL_success_2023-06-26_Mon_Jun_26_14:10:03_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-06-26_Mon_Jun_26_14:10:03_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_banana_TRI_success_2023-11-20_Mon_Nov_20_15:22:26_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-20_Mon_Nov_20_15:22:26_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_banana_TRI_success_2023-11-20_Mon_Nov_20_15:22:26_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-20_Mon_Nov_20_15:22:26_2023_post_traj_2",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 7,
+        "max": 10,
+        "avg": 9.5
+      }
+    },
+    "open_the_cabinet": {
+      "trajectory_count": 12,
+      "trajectories": [
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-14_Tue_Nov_14_18:54:27_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-14_Tue_Nov_14_18:54:27_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-14_Tue_Nov_14_18:54:27_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-11-14_Tue_Nov_14_18:54:27_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-20_Mon_Nov_20_11:12:47_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-11-20_Mon_Nov_20_11:12:47_2023_post_traj_2",
+          "point_count": 18
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-16_Thu_Nov_16_11:07:14_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-16_Thu_Nov_16_11:07:14_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-16_Thu_Nov_16_11:07:14_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-11-16_Thu_Nov_16_11:07:14_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-30_Thu_Nov_30_11:39:35_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-30_Thu_Nov_30_11:39:35_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_cabinet_IPRL_success_2023-04-30_Sun_Apr_30_18:30:02_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-04-30_Sun_Apr_30_18:30:02_2023_post_traj_1",
+          "point_count": 25
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-30_Thu_Nov_30_11:40:05_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-11-30_Thu_Nov_30_11:40:05_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_cabinet_RAIL_success_2023-11-29_Wed_Nov_29_16:40:47_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-11-29_Wed_Nov_29_16:40:47_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_cabinet_REAL_success_2023-05-20_Sat_May_20_16:02:52_2023_post_traj_2",
+          "original_id": "REAL_success_2023-05-20_Sat_May_20_16:02:52_2023_post_traj_2",
+          "point_count": 23
+        },
+        {
+          "id": "open_the_cabinet_TRI_success_2023-11-01_Wed_Nov__1_15:15:18_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-01_Wed_Nov__1_15:15:18_2023_post_traj_1",
+          "point_count": 11
+        },
+        {
+          "id": "open_the_cabinet_IPRL_success_2023-06-30_Fri_Jun_30_19:17:52_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_19:17:52_2023_post_traj_2",
+          "point_count": 15
+        }
+      ],
+      "point_count_stats": {
+        "min": 10,
+        "max": 25,
+        "avg": 14.0
+      }
+    },
+    "open_the_drawer": {
+      "trajectory_count": 30,
+      "trajectories": [
+        {
+          "id": "open_the_drawer_REAL_success_2023-08-24_Thu_Aug_24_14:57:05_2023_post_traj_2",
+          "original_id": "REAL_success_2023-08-24_Thu_Aug_24_14:57:05_2023_post_traj_2",
+          "point_count": 30
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-05-25_Thu_May_25_13:48:15_2023_post_traj_2",
+          "original_id": "IRIS_success_2023-05-25_Thu_May_25_13:48:15_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_drawer_REAL_success_2023-05-20_Sat_May_20_15:16:11_2023_post_traj_2",
+          "original_id": "REAL_success_2023-05-20_Sat_May_20_15:16:11_2023_post_traj_2",
+          "point_count": 24
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_17:24:54_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_17:24:54_2023_post_traj_1",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_PennPAL_success_2023-07-07_Fri_Jul__7_20:45:41_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-07-07_Fri_Jul__7_20:45:41_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:50:42_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:50:42_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_14:27:58_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_14:27:58_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_14:27:58_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_14:27:58_2023_post_traj_2",
+          "point_count": 13
+        },
+        {
+          "id": "open_the_drawer_TRI_success_2023-10-26_Thu_Oct_26_11:14:34_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-26_Thu_Oct_26_11:14:34_2023_post_traj_1",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_TRI_success_2023-10-26_Thu_Oct_26_11:14:34_2023_post_traj_2",
+          "original_id": "TRI_success_2023-10-26_Thu_Oct_26_11:14:34_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-15_Sat_Jul_15_19:09:48_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-15_Sat_Jul_15_19:09:48_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_18:35:50_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_18:35:50_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_ILIAD_success_2023-05-19_Fri_May_19_12:53:10_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-19_Fri_May_19_12:53:10_2023_post_traj_1",
+          "point_count": 75
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:44:47_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:44:47_2023_post_traj_1",
+          "point_count": 23
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:49:25_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:49:25_2023_post_traj_1",
+          "point_count": 23
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:34:50_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:34:50_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:34:50_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:34:50_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_14:52:23_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_14:52:23_2023_post_traj_2",
+          "point_count": 40
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_15:52:29_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_15:52:29_2023_post_traj_1",
+          "point_count": 20
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:39:33_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:39:33_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:39:33_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:39:33_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_18:45:10_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_18:45:10_2023_post_traj_1",
+          "point_count": 22
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:51:33_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:51:33_2023_post_traj_1",
+          "point_count": 47
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:52:26_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:52:26_2023_post_traj_1",
+          "point_count": 28
+        },
+        {
+          "id": "open_the_drawer_TRI_success_2023-10-19_Thu_Oct_19_12:06:40_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-19_Thu_Oct_19_12:06:40_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_drawer_IRIS_success_2023-06-01_Thu_Jun__1_13:31:24_2023_post_traj_2",
+          "original_id": "IRIS_success_2023-06-01_Thu_Jun__1_13:31:24_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_IPRL_success_2023-05-13_Sat_May_13_09:41:44_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-05-13_Sat_May_13_09:41:44_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_18:24:16_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_18:24:16_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_18:24:16_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_18:24:16_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "open_the_drawer_TRI_success_2023-10-19_Thu_Oct_19_10:24:59_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-19_Thu_Oct_19_10:24:59_2023_post_traj_1",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 10,
+        "max": 75,
+        "avg": 22.2
+      }
+    },
+    "close_the_drawer": {
+      "trajectory_count": 20,
+      "trajectories": [
+        {
+          "id": "close_the_drawer_PennPAL_success_2023-07-07_Fri_Jul__7_21:13:41_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-07-07_Fri_Jul__7_21:13:41_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_GuptaLab_success_2023-06-18_Sun_Jun_18_19:50:56_2023_post_traj_2",
+          "original_id": "GuptaLab_success_2023-06-18_Sun_Jun_18_19:50:56_2023_post_traj_2",
+          "point_count": 16
+        },
+        {
+          "id": "close_the_drawer_IPRL_success_2023-05-05_Fri_May__5_16:19:45_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-05-05_Fri_May__5_16:19:45_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_GuptaLab_success_2023-06-18_Sun_Jun_18_21:34:38_2023_post_traj_2",
+          "original_id": "GuptaLab_success_2023-06-18_Sun_Jun_18_21:34:38_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "close_the_drawer_TRI_success_2023-11-14_Tue_Nov_14_10:59:19_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-14_Tue_Nov_14_10:59:19_2023_post_traj_1",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_TRI_success_2023-11-14_Tue_Nov_14_10:59:19_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-14_Tue_Nov_14_10:59:19_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:52:08_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:52:08_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:33:04_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:33:04_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_PennPAL_success_2023-07-07_Fri_Jul__7_21:06:26_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-07-07_Fri_Jul__7_21:06:26_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "close_the_drawer_TRI_success_2023-11-13_Mon_Nov_13_15:18:04_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-13_Mon_Nov_13_15:18:04_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_PennPAL_success_2023-07-07_Fri_Jul__7_21:26:02_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-07-07_Fri_Jul__7_21:26:02_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_TRI_success_2023-11-14_Tue_Nov_14_10:52:19_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-14_Tue_Nov_14_10:52:19_2023_post_traj_2",
+          "point_count": 25
+        },
+        {
+          "id": "close_the_drawer_PennPAL_success_2023-07-07_Fri_Jul__7_21:12:32_2023_post_traj_2",
+          "original_id": "PennPAL_success_2023-07-07_Fri_Jul__7_21:12:32_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_15:05:59_2023_post_traj_1",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_15:05:59_2023_post_traj_1",
+          "point_count": 22
+        },
+        {
+          "id": "close_the_drawer_RAIL_success_2023-07-14_Fri_Jul_14_15:05:59_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-14_Fri_Jul_14_15:05:59_2023_post_traj_2",
+          "point_count": 22
+        },
+        {
+          "id": "close_the_drawer_RAIL_success_2023-07-21_Fri_Jul_21_16:18:39_2023_post_traj_2",
+          "original_id": "RAIL_success_2023-07-21_Fri_Jul_21_16:18:39_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_TRI_success_2023-10-26_Thu_Oct_26_14:42:27_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-26_Thu_Oct_26_14:42:27_2023_post_traj_1",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_IRIS_success_2023-07-05_Wed_Jul__5_15:45:12_2023_post_traj_2",
+          "original_id": "IRIS_success_2023-07-05_Wed_Jul__5_15:45:12_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "close_the_drawer_IPRL_success_2023-06-30_Fri_Jun_30_22:11:16_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_22:11:16_2023_post_traj_1",
+          "point_count": 78
+        },
+        {
+          "id": "close_the_drawer_IPRL_success_2023-06-30_Fri_Jun_30_22:11:16_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-06-30_Fri_Jun_30_22:11:16_2023_post_traj_2",
+          "point_count": 60
+        }
+      ],
+      "point_count_stats": {
+        "min": 10,
+        "max": 78,
+        "avg": 22.6
+      }
+    },
+    "pickup_the_cup": {
+      "trajectory_count": 40,
+      "trajectories": [
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:16:39_2023_post_traj_1",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:16:39_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:16:39_2023_post_traj_2",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:16:39_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:09_2023_post_traj_1",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:09_2023_post_traj_1",
+          "point_count": 8
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:09_2023_post_traj_2",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:09_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_10:24:38_2023_post_traj_1",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_10:24:38_2023_post_traj_1",
+          "point_count": 7
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-13_Mon_Nov_13_14:48:43_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-13_Mon_Nov_13_14:48:43_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-15_Mon_May_15_01:05:39_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_01:05:39_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-15_Mon_May_15_01:05:39_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_01:05:39_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_IPRL_success_2023-04-20_Thu_Apr_20_23:14:48_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-04-20_Thu_Apr_20_23:14:48_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "pickup_the_cup_IPRL_success_2023-04-20_Thu_Apr_20_23:14:48_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-04-20_Thu_Apr_20_23:14:48_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-07-20_Thu_Jul_20_12:41:14_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_12:41:14_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-07-20_Thu_Jul_20_12:41:14_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_12:41:14_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_REAL_success_2023-08-31_Thu_Aug_31_15:34:42_2023_post_traj_2",
+          "original_id": "REAL_success_2023-08-31_Thu_Aug_31_15:34:42_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-07_Tue_Nov__7_16:47:38_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-07_Tue_Nov__7_16:47:38_2023_post_traj_2",
+          "point_count": 8
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-30_Thu_Nov_30_13:34:50_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-30_Thu_Nov_30_13:34:50_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-16_Thu_Nov_16_10:17:39_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-16_Thu_Nov_16_10:17:39_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-16_Thu_Nov_16_10:17:39_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-16_Thu_Nov_16_10:17:39_2023_post_traj_2",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-07-20_Thu_Jul_20_11:48:30_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_11:48:30_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-07-20_Thu_Jul_20_11:48:30_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_11:48:30_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-13_Mon_Nov_13_14:12:24_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-13_Mon_Nov_13_14:12:24_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_IRIS_success_2023-03-02_Thu_Mar__2_15_16_09_2023_post_traj_1",
+          "original_id": "IRIS_success_2023-03-02_Thu_Mar__2_15_16_09_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_IRIS_success_2023-03-02_Thu_Mar__2_15_16_09_2023_post_traj_2",
+          "original_id": "IRIS_success_2023-03-02_Thu_Mar__2_15_16_09_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:39_2023_post_traj_1",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:39_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:39_2023_post_traj_2",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_09:25:39_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-05-11_Thu_May_11_17:03:10_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-11_Thu_May_11_17:03:10_2023_post_traj_1",
+          "point_count": 9
+        },
+        {
+          "id": "pickup_the_cup_ILIAD_success_2023-05-11_Thu_May_11_17:03:10_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-11_Thu_May_11_17:03:10_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_10:13:07_2023_post_traj_1",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_10:13:07_2023_post_traj_1",
+          "point_count": 6
+        },
+        {
+          "id": "pickup_the_cup_AUTOLab_success_2023-07-27_Thu_Jul_27_10:13:07_2023_post_traj_2",
+          "original_id": "AUTOLab_success_2023-07-27_Thu_Jul_27_10:13:07_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-15_Mon_May_15_02:29:59_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_02:29:59_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-01_Wed_Nov__1_10:53:55_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-01_Wed_Nov__1_10:53:55_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-01_Wed_Nov__1_10:53:55_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-01_Wed_Nov__1_10:53:55_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-30_Thu_Nov_30_17:06:14_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-30_Thu_Nov_30_17:06:14_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-30_Thu_Nov_30_17:06:14_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-30_Thu_Nov_30_17:06:14_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-15_Mon_May_15_02:29:34_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_02:29:34_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-15_Mon_May_15_02:29:34_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_02:29:34_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-30_Thu_Nov_30_17:03:12_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-30_Thu_Nov_30_17:03:12_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-29_Wed_Nov_29_10:35:23_2023_post_traj_1",
+          "original_id": "TRI_success_2023-11-29_Wed_Nov_29_10:35:23_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_TRI_success_2023-11-29_Wed_Nov_29_10:35:23_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-29_Wed_Nov_29_10:35:23_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-09_Tue_May__9_03:28:25_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-09_Tue_May__9_03:28:25_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_cup_CLVR_success_2023-05-09_Tue_May__9_03:28:25_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-09_Tue_May__9_03:28:25_2023_post_traj_2",
+          "point_count": 10
+        }
+      ],
+      "point_count_stats": {
+        "min": 6,
+        "max": 15,
+        "avg": 9.925
+      }
+    },
+    "pickup_the_mug": {
+      "trajectory_count": 19,
+      "trajectories": [
+        {
+          "id": "pickup_the_mug_IPRL_success_2023-09-22_Fri_Sep_22_21:37:07_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-09-22_Fri_Sep_22_21:37:07_2023_post_traj_1",
+          "point_count": 25
+        },
+        {
+          "id": "pickup_the_mug_ILIAD_success_2023-06-04_Sun_Jun__4_20:55:07_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-06-04_Sun_Jun__4_20:55:07_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_CLVR_success_2023-05-15_Mon_May_15_02:10:02_2023_post_traj_1",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_02:10:02_2023_post_traj_1",
+          "point_count": 25
+        },
+        {
+          "id": "pickup_the_mug_CLVR_success_2023-05-15_Mon_May_15_02:10:02_2023_post_traj_2",
+          "original_id": "CLVR_success_2023-05-15_Mon_May_15_02:10:02_2023_post_traj_2",
+          "point_count": 12
+        },
+        {
+          "id": "pickup_the_mug_REAL_success_2023-06-01_Thu_Jun__1_18:56:31_2023_post_traj_1",
+          "original_id": "REAL_success_2023-06-01_Thu_Jun__1_18:56:31_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_REAL_success_2023-06-01_Thu_Jun__1_18:56:31_2023_post_traj_2",
+          "original_id": "REAL_success_2023-06-01_Thu_Jun__1_18:56:31_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_REAL_success_2023-04-18_Tue_Apr_18_16_48_55_2023_post_traj_1",
+          "original_id": "REAL_success_2023-04-18_Tue_Apr_18_16_48_55_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_REAL_success_2023-04-18_Tue_Apr_18_16_48_55_2023_post_traj_2",
+          "original_id": "REAL_success_2023-04-18_Tue_Apr_18_16_48_55_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_REAL_success_2023-04-18_Tue_Apr_18_16_52_32_2023_post_traj_2",
+          "original_id": "REAL_success_2023-04-18_Tue_Apr_18_16_52_32_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_ILIAD_success_2023-05-11_Thu_May_11_17:13:22_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-05-11_Thu_May_11_17:13:22_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_ILIAD_success_2023-05-11_Thu_May_11_17:13:22_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-05-11_Thu_May_11_17:13:22_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_GuptaLab_success_2023-04-30_Sun_Apr_30_14:39:57_2023_post_traj_1",
+          "original_id": "GuptaLab_success_2023-04-30_Sun_Apr_30_14:39:57_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_TRI_success_2023-10-23_Mon_Oct_23_15:31:33_2023_post_traj_1",
+          "original_id": "TRI_success_2023-10-23_Mon_Oct_23_15:31:33_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_IPRL_success_2023-09-22_Fri_Sep_22_22:24:50_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-09-22_Fri_Sep_22_22:24:50_2023_post_traj_2",
+          "point_count": 15
+        },
+        {
+          "id": "pickup_the_mug_TRI_success_2023-11-07_Tue_Nov__7_14:59:31_2023_post_traj_2",
+          "original_id": "TRI_success_2023-11-07_Tue_Nov__7_14:59:31_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_ILIAD_success_2023-07-20_Thu_Jul_20_10:23:20_2023_post_traj_1",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_10:23:20_2023_post_traj_1",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_ILIAD_success_2023-07-20_Thu_Jul_20_10:23:20_2023_post_traj_2",
+          "original_id": "ILIAD_success_2023-07-20_Thu_Jul_20_10:23:20_2023_post_traj_2",
+          "point_count": 10
+        },
+        {
+          "id": "pickup_the_mug_IPRL_success_2023-09-22_Fri_Sep_22_21:38:56_2023_post_traj_1",
+          "original_id": "IPRL_success_2023-09-22_Fri_Sep_22_21:38:56_2023_post_traj_1",
+          "point_count": 15
+        },
+        {
+          "id": "pickup_the_mug_IPRL_success_2023-09-22_Fri_Sep_22_21:40:46_2023_post_traj_2",
+          "original_id": "IPRL_success_2023-09-22_Fri_Sep_22_21:40:46_2023_post_traj_2",
+          "point_count": 15
+        }
+      ],
+      "point_count_stats": {
+        "min": 10,
+        "max": 25,
+        "avg": 12.473684210526315
+      }
+    }
+  }
+}
