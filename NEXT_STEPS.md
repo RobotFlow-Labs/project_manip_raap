@@ -1,58 +1,79 @@
-# BENZAITEN — Execution Ledger
+# MANIP-RAAP — Execution Ledger
 
-Resume rule: Read this file COMPLETELY before writing any code.
-This project covers exactly ONE paper: RAAP: Affordance Prediction (ICRA 2026).
+Resume rule: Read this file completely before making changes.
+This project covers exactly one paper: RAAP: Retrieval-Augmented Affordance Prediction with Cross-Image Action Alignment.
 
 ## 1. Working Rules
-- Work only inside `project_benzaiten/`
-- This wave has 17 parallel projects, 17 papers, 17 agents
-- Prefix every commit with `[BENZAITEN]`
-- Stage only `project_benzaiten/` files
-- VERIFY THE PAPER BEFORE BUILDING ANYTHING
+- Work only inside `project_manip_raap/`
+- Use `uv` for environment and package management
+- Target Python `3.11`
+- Keep the local Mac path runnable without external checkpoint downloads
+- Preserve a clean handoff path for later CUDA/server training
 
-## 2. The Paper
-- **Title**: RAAP: Affordance Prediction (ICRA 2026)
-- **ArXiv**: 2603.29419
-- **Link**: https://arxiv.org/abs/2603.29419
-- **Repo**: https://github.com/waterEand/RAAP
-- **Compute**: GPU-NEED
-- **Verification status**: ArXiv ID ✅ | Repo ✅ | Paper read ⬜
+## 2. Paper
+- Title: `RAAP: Retrieval-Augmented Affordance Prediction with Cross-Image Action Alignment`
+- ArXiv: `2603.29419`
+- Repo reference: `repositories/RAAP`
+- Local paper PDF: `papers/2603.29419.pdf`
+- Verification status: paper-aligned defaults loaded | bundled subset verified | reference repo inspected
 
 ## 3. Current Status
-- **Date**: 2026-04-03
-- **Phase**: Scaffold (just created)
-- **MVP Readiness**: 5%
-- **Accomplished**: Project scaffolded with standard structure
-- **TODO**:
-  1. Download paper PDF
-  2. Clone reference repo to /Volumes/AIFlowDev/RobotFlowLabs/repos/wave7
-  3. Read paper thoroughly
-  4. Fill in CLAUDE.md core method / what we take / skip / adapt
-  5. Fill in PRD.md sections 1, 3-6, 8-11
-  6. Run reference demo/inference
-  7. Begin Phase 1 verification
-- **Blockers**: None
+- Date: `2026-04-03`
+- Phase: `PRD-03 complete locally`
+- MVP Readiness: `34%`
+- Current active task: `PRD-0401 — rebuild cleaned split generation`
 
-## 4. Datasets
-### Required for this paper
-| Dataset | Size | URL | Format | Phase Needed |
-|---------|------|-----|--------|-------------|
-| (TODO after reading paper) | — | — | — | Phase 1 |
+## 4. Completed In This Session
+- PRD-01 foundation completed:
+  - normalized package from `anima_benzaiten` to `anima_manip_raap`
+  - upgraded project baseline to Python `3.11`
+  - added typed TOML-backed settings and affordance sample contracts
+  - rebuilt dataset + task-aware memory index over bundled RAAP subset
+- PRD-02 core local model path completed:
+  - implemented `SDContactTransfer`
+  - implemented `FiLMModulation`, `SiglipPatchEncoder`, and `RAAPAlignmentModel`
+  - implemented normalized-vector loss and deterministic one-step train CLI
+- PRD-03 inference path completed:
+  - added CLIP-style lightweight retriever
+  - added deterministic segmentation wrapper
+  - added 2D-to-3D lift + inference pipeline
+  - added `scripts/infer.py` and overlay rendering
 
-### Check shared volume first
-/Volumes/AIFlowDev/RobotFlowLabs/datasets
+## 5. Verification Snapshot
+- `uv sync --python 3.11 --extra dev` ✅
+- `uv run python -c "import anima_manip_raap; print(anima_manip_raap.__version__)"` ✅
+- `uv run pytest tests/test_config.py tests/test_dataset.py tests/test_memory_index.py -v` ✅
+- `uv run pytest tests/test_sd_correspondence.py tests/test_alignment_transformer.py tests/test_train_step.py -v` ✅
+- `uv run python scripts/train.py --config configs/raap/default.toml --task open_the_drawer --max-steps 1` ✅
+- `uv run pytest tests/test_inference_pipeline.py tests/test_lift_and_execute.py -v` ✅
+- `uv run python scripts/infer.py --image repositories/RAAP/demo/drawer.jpg --task open_the_drawer --segment-object drawer` ✅
 
-### Download
-`bash scripts/download_data.sh`
+## 6. Generated Local Artifacts
+- One-step checkpoint: `artifacts/checkpoints/open_the_drawer_k3.pt`
+- Inference overlay: `artifacts/inference/overlay.png`
 
-## 5. Hardware
-- ZED 2i stereo camera: Available
-- Unitree L2 3D LiDAR: Available
-- xArm 6 cobot: Pending purchase
-- Mac Studio M-series: MLX dev
-- 8x RTX 6000 Pro Blackwell: GCloud
+## 7. CUDA / Server Hand-Off Notes
+- Local Mac prebuild uses standard `torch` wheels and lightweight fallbacks for encoder/retrieval/segmentation.
+- For the CUDA training environment, keep Python `3.11` and use `uv`.
+- Expected server bootstrap:
+  - `uv sync --python 3.11 --extra dev --extra training`
+  - `uv pip install --python .venv/bin/python --index-url https://download.pytorch.org/whl/cu124 torch torchvision`
+- The config already records the intended CUDA PyTorch index URL in:
+  - `configs/default.toml`
+  - `configs/raap/default.toml`
 
-## 6. Session Log
+## 8. Next Build Targets
+1. PRD-0401: rebuild cleaned split generation from the bundled subset and reference split metadata.
+2. PRD-0402: add MAE/K-sweep/ablation evaluation over the current pipeline.
+3. PRD-0403: generate paper-comparison outputs and reproducibility summaries.
+4. PRD-05+: add API, Docker, and ROS2 after offline evaluation is stable.
+
+## 9. Known Gaps
+- SigLIP encoder currently uses a local patch-projector fallback by default; pretrained HF loading is wired but not exercised here.
+- Segmentation and retrieval wrappers are deterministic local substitutes, not the final Grounded-SAM / CLIP production backends.
+- The train CLI is verified for one-step local execution; long-run GPU training is still pending.
+
+## 10. Session Log
 | Date | Agent | What Happened |
 |------|-------|---------------|
-| 2026-04-03 | ANIMA Research Agent | Project scaffolded |
+| 2026-04-03 | Codex | Completed PRD-01 through PRD-03 with local verification, one-step train checkpoint, and inference CLI overlay output |

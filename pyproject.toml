@@ -3,20 +3,43 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "anima-benzaiten"
+name = "anima-manip-raap"
 version = "0.1.0"
-description = "ANIMA BENZAITEN — RAAP: Affordance Prediction (ICRA 2026)"
-requires-python = ">=3.10"
+description = "ANIMA MANIP-RAAP — RAAP affordance prediction"
+requires-python = ">=3.11"
 dependencies = [
-    "torch>=2.0",
-    "numpy",
-    "opencv-python",
+    "numpy>=1.26",
+    "opencv-python>=4.10",
+    "pillow>=10.4",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.5",
+    "pyyaml>=6.0",
+    "scipy>=1.14",
+    "torch>=2.4",
+    "torchvision>=0.19",
 ]
 
 [project.optional-dependencies]
-mlx = ["mlx>=0.10", "mlx-nn"]
-dev = ["pytest", "ruff", "mypy"]
+api = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+dev = [
+    "mypy>=1.11",
+    "pytest>=8.3",
+    "ruff>=0.6.9",
+]
+mlx = [
+    "mlx>=0.19; platform_system == 'Darwin'",
+]
+training = [
+    "safetensors>=0.4.5",
+    "transformers>=4.45",
+]
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

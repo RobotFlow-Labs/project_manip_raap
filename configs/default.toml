@@ -1,17 +1,25 @@
 [project]
-name = "anima-benzaiten"
-codename = "BENZAITEN"
-functional_name = "MANIP-raap"
+name = "anima-manip-raap"
+codename = "MANIP-RAAP"
+functional_name = "MANIP-RAAP"
 wave = 7
 paper_arxiv = "2603.29419"
 
 [compute]
 backend = "auto"  # "mlx", "cuda", "auto"
 precision = "fp32"
+target_python = "3.11"
+cuda_torch_index_url = "https://download.pytorch.org/whl/cu124"
 
 [data]
 shared_volume = "/Volumes/AIFlowDev/RobotFlowLabs/datasets"
 repos_volume = "/Volumes/AIFlowDev/RobotFlowLabs/repos/wave7"
+local_reference_subset = "repositories/RAAP/datasets/droid_masked_images"
+default_task_filter = ["open_the_drawer"]
+img_size = 384
+retrieval_k = 3
+top_k_within = 2
+top_k_cross = 5
 
 [hardware]
 zed2i = true
